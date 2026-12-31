@@ -25,8 +25,10 @@ Licence
 This library is released under specific Dual Licensing Terms - Non-Commercial 
 and Commercial Subscription Licence. See [latest licence](https://rateslib.com/py/en/latest/i_licence.html)
 
-As of version 3.0 the source code is developed privately by *Enterprise Licence Holders* and
-released publicly.
+As of version 3.0, the source code is developed privately by *Enterprise Licence Holders* and
+released publicly. The code files added to this repository are the files found in
+public releases, excluding the architecture dependent executable Rust binary. This package
+must be installed from PyPi.
 
 Get Started
 ===========
