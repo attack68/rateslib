@@ -1,0 +1,266 @@
+{
+    "usd_ibor": {
+        "accrual_offset": "-2b",
+        "calendar": "nyc",
+        "modifier": "mf",
+        "eom": true,
+        "convention": "act360",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1b",
+            "1w",
+            "1m",
+            "2m",
+            "3m",
+            "6m",
+            "12m"
+        ]
+    },
+    "usd_rfr": {
+        "accrual_offset": "0b",
+        "calendar": "nyc",
+        "modifier": "f",
+        "eom": false,
+        "convention": "act360",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1b"
+        ]
+    },
+    "gbp_ibor": {
+        "accrual_offset": "0b",
+        "calendar": "ldn",
+        "modifier": "mf",
+        "eom": true,
+        "convention": "act365f",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1b",
+            "1w",
+            "1m",
+            "2m",
+            "3m",
+            "6m",
+            "12m"
+        ]
+    },
+    "gbp_rfr": {
+        "accrual_offset": "0b",
+        "calendar": "ldn",
+        "modifier": "f",
+        "eom": false,
+        "convention": "act365f",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1b"
+        ]
+    },
+    "sek_rfr": {
+        "accrual_offset": "0b",
+        "calendar": "stk",
+        "modifier": "f",
+        "eom": true,
+        "convention": "act360",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1b"
+        ]
+    },
+    "eur_ibor": {
+        "accrual_offset": "-2b",
+        "calendar": "tgt",
+        "modifier": "mf",
+        "eom": false,
+        "convention": "act360",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1w",
+            "1m",
+            "3m",
+            "6m",
+            "12m"
+        ]
+    },
+    "sek_ibor": {
+        "accrual_offset": "-2b",
+        "calendar": "stk",
+        "modifier": "mf",
+        "eom": false,
+        "convention": "act360",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "2b",
+            "1w",
+            "1m",
+            "2m",
+            "3m",
+            "6m"
+        ]
+    },
+    "eur_rfr": {
+        "accrual_offset": "0b",
+        "calendar": "tgt",
+        "modifier": "f",
+        "eom": false,
+        "convention": "act360",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1b"
+        ]
+    },
+    "nok_ibor": {
+        "accrual_offset": "-2b",
+        "calendar": "osl",
+        "modifier": "mf",
+        "eom": false,
+        "convention": "act360",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1w",
+            "1m",
+            "2m",
+            "3m",
+            "6m"
+        ]
+    },
+    "nok_rfr": {
+        "accrual_offset": "0b",
+        "calendar": "osl",
+        "modifier": "f",
+        "eom": false,
+        "convention": "act365f",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1b"
+        ]
+    },
+    "chf_ibor": {
+        "accrual_offset": "-2b",
+        "calendar": "zur",
+        "modifier": "mf",
+        "eom": false,
+        "convention": "act360",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1b",
+            "1w",
+            "1m",
+            "2m",
+            "3m",
+            "6m",
+            "12m"
+        ]
+    },
+    "chf_rfr": {
+        "accrual_offset": "0b",
+        "calendar": "zur",
+        "modifier": "f",
+        "eom": false,
+        "convention": "act360",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1b"
+        ]
+    },
+    "cad_ibor": {
+        "accrual_offset": "-2b",
+        "calendar": "tro",
+        "modifier": "mf",
+        "eom": false,
+        "convention": "act365f",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1m",
+            "2m",
+            "3m",
+            "6m",
+            "12m"
+        ]
+    },
+    "cad_rfr": {
+        "accrual_offset": "0b",
+        "calendar": "tro",
+        "modifier": "f",
+        "eom": false,
+        "convention": "act365f",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1b"
+        ]
+    },
+    "jpy_ibor": {
+        "accrual_offset": "-2b",
+        "calendar": "tyo",
+        "modifier": "mf",
+        "eom": false,
+        "convention": "act365f",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1m",
+            "3m",
+            "6m"
+        ]
+    },
+    "jpy_rfr": {
+        "accrual_offset": "0b",
+        "calendar": "tyo",
+        "modifier": "f",
+        "eom": false,
+        "convention": "act365f",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1b"
+        ]
+    },
+    "aud_ibor": {
+        "accrual_offset": "0b",
+        "calendar": "syd",
+        "modifier": "mf",
+        "eom": true,
+        "convention": "act365f",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1m",
+            "2m",
+            "3m",
+            "4m",
+            "5m",
+            "6m"
+        ]
+    },
+    "aud_rfr": {
+        "accrual_offset": "0b",
+        "calendar": "syd",
+        "modifier": "f",
+        "eom": false,
+        "convention": "act365f",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1b"
+        ]
+    },
+    "nzd_ibor": {
+        "accrual_offset": "0b",
+        "calendar": "wlg",
+        "modifier": "mf",
+        "eom": true,
+        "convention": "act365f",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1m",
+            "3m",
+            "6m"
+        ]
+    },
+    "nzd_rfr": {
+        "accrual_offset": "0b",
+        "calendar": "wlg",
+        "modifier": "f",
+        "eom": false,
+        "convention": "act365f",
+        "zero_period_stub": "shortfront",
+        "tenors": [
+            "1b"
+        ]
+    }
+}

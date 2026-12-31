@@ -1,0 +1,202 @@
+{
+    "eurusd": {
+        "pair": "eurusd",
+        "calendar": "tgt|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "ldn",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": false
+    },
+    "usdeur": {
+        "pair": "usdeur",
+        "calendar": "tgt|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "ldn",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": false
+    },
+    "eurgbp": {
+        "pair": "eurgbp",
+        "calendar": "ldn,tgt|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "ldn",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": true
+    },
+    "eursek": {
+        "pair": "eursek",
+        "calendar": "stk,tgt|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "stk,tgt",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": false
+    },
+    "gbpusd": {
+        "pair": "gbpusd",
+        "calendar": "ldn|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "ldn",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": false
+    },
+    "usdcad": {
+        "pair": "usdcad",
+        "calendar": "tro|fed",
+        "settle": "1b",
+        "isda_mtm_calendar": "ldn,nyc,tro",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": false
+    },
+    "cadusd": {
+        "pair": "cadusd",
+        "calendar": "tro|fed",
+        "settle": "1b",
+        "isda_mtm_calendar": "ldn,nyc,tro",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": false
+    },
+    "gbpcad": {
+        "pair": "gbpcad",
+        "calendar": "ldn,tro|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "ldn,nyc,tro",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": true
+    },
+    "usdnok_wmr": {
+        "pair": "usdnok",
+        "calendar": "osl|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "osl",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": true
+    },
+    "usdnok": {
+        "pair": "usdnok",
+        "calendar": "osl|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "osl",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": false
+    },
+    "nokusd_wmr": {
+        "pair": "nokusd",
+        "calendar": "osl|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "osl",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": true
+    },
+    "nokusd": {
+        "pair": "nokusd",
+        "calendar": "osl|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "osl",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": false
+    },
+    "usdsek": {
+        "pair": "usdsek",
+        "calendar": "stk|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "stk",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": true
+    },
+    "chfsek": {
+        "pair": "chfsek",
+        "calendar": "stk,zur|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "ldn,stk,zur",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": true
+    },
+    "usdchf": {
+        "pair": "usdchf",
+        "calendar": "zur|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "ldn",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": true
+    },
+    "seknok": {
+        "pair": "seknok",
+        "calendar": "osl,stk|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "osl,stk",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": true
+    },
+    "audusd": {
+        "pair": "audusd",
+        "calendar": "syd|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "ldn,nyc,syd",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": false
+    },
+    "usdjpy": {
+        "pair": "usdjpy",
+        "calendar": "tyo|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "ldn,nyc,tyo",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": false
+    },
+    "nzdusd": {
+        "pair": "nzdusd",
+        "calendar": "wlg|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "ldn,nyc,wlg",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": true
+    },
+    "audnzd": {
+        "pair": "audnzd",
+        "calendar": "syd,wlg|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "ldn,nyc,syd,wlg",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": true
+    },
+    "usdinr": {
+        "pair": "usdinr",
+        "calendar": "mum|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "mum",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": false
+    },
+    "sekusd": {
+        "pair": "sekusd",
+        "calendar": "stk|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "stk",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": true
+    },
+    "gbpeur": {
+        "pair": "gbpeur",
+        "calendar": "ldn,tgt|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "ldn",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": true
+    },
+    "usdcny": {
+        "pair": "usdcny",
+        "calendar": "bjs|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "bjs,ldn,nyc",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": false
+    },
+    "cnyusd": {
+        "pair": "cnyusd",
+        "calendar": "bjs|fed",
+        "settle": "2b",
+        "isda_mtm_calendar": "bjs,ldn,nyc",
+        "isda_mtm_settle": "-2b",
+        "allow_cross": false
+    }
+}
