@@ -5,11 +5,8 @@
 <div style="text-align: center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frateslib.com%2Fpy%2Fen%2Flatest%2F_static%2Fbadges.json&query=%24.python&label=Python&color=blue" alt="Python">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frateslib.com%2Fpy%2Fen%2Flatest%2F_static%2Fbadges.json&query=%24.pypi&label=PyPi&color=blue" alt="PyPi">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frateslib.com%2Fpy%2Fen%2Flatest%2F_static%2Fbadges.json&query=%24.conda&label=Conda&color=blue" alt="Conda">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frateslib.com%2Fpy%2Fen%2Flatest%2F_static%2Fbadges.json&query=%24.licence&label=Licence&color=red" alt="Licence">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frateslib.com%2Fpy%2Fen%2Flatest%2F_static%2Fbadges.json&query=%24.status&label=Status&color=green" alt="Status">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frateslib.com%2Fpy%2Fen%2Flatest%2F_static%2Fbadges.json&query=%24.coverage&label=Coverage&color=green" alt="Coverage">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frateslib.com%2Fpy%2Fen%2Flatest%2F_static%2Fbadges.json&query=%24.style&label=Code%20Style&color=black" alt="Code Style">
 </div>
 
 # Rateslib
@@ -22,14 +19,14 @@ The techniques and object interaction within *rateslib* were inspired by
 the requirements of multi-disciplined fixed income teams working, both cooperatively
 and independently, within global investment banks.
 
-
 Licence
 =======
 
-This library is released under specific Dual Licensing Terms - Source-Available Non-Commercial Licence
+This library is released under specific Dual Licensing Terms - Non-Commercial 
 and Commercial Subscription Licence. See [latest licence](https://rateslib.com/py/en/latest/i_licence.html)
 
-This project is source-available, **not** open source. Commercial use requires a paid licence.
+As of version 3.0 the source code is developed privately by *Enterprise Licence Holders* and
+released publicly.
 
 Get Started
 ===========
